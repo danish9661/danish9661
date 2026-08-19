@@ -4,10 +4,10 @@
 
 [![What I do](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=2563EB&center=true&vCenter=true&width=720&lines=Embedded+Systems+%C2%B7+IoT+Firmware;Building+OpenHW+Studio+Tools;Bridging+Hardware+and+Machine+Learning;I+turn+complex+hardware+into+accessible+solutions)](#)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![GitHub](https://img.shields.io/badge/GitHub-1d1d1f?style=for-the-badge&logo=github&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://danish9661.github.io/aboutme/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-danish966)
+[![npm](https://shields.io)](https://www.npmjs.com/~danish9661)
+[![Email](https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white)](9661346164h@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=danish9661&color=2563EB&style=flat&label=Profile+views)
 
@@ -98,6 +98,6 @@ Whether it's writing close-to-the-metal C++ for an ESP32 or structuring a data p
 
 I'm always up for discussing embedded systems, DSP, and how ML can be pushed to the edge.
 
-**Let's build something.** · [Email me](#) · [LinkedIn](#) · [Portfolio](#)
+**Let's build something.** · [Email me](9661346164h@gmail.com) · [LinkedIn](https://www.linkedin.com/in/md-danish966/) · [Portfolio](https://danish9661.github.io/aboutme/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:3B82F6,100:2563EB&height=120&section=footer" alt="" />
