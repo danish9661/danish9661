@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://danish9661.github.io/aboutme/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-danish966)
-[![npm](https://shields.io)](https://www.npmjs.com/~danish9661)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~danish9661)
 [![Email](https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white)](9661346164h@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=danish9661&color=2563EB&style=flat&label=Profile+views)
