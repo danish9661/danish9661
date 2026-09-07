@@ -30,6 +30,8 @@ I'm an engineer who ships across **Embedded Systems**, **IoT**, and **Machine Le
 | --- | --- |
 | **[OpenHW-Studio](https://github.com/OpenHW-Studio)** | Tools and platforms for open-source hardware development. Focuses on bringing better workflows and accessibility to embedded engineers. · `C++` `Embedded` `PlatformIO` |
 | **[STM32-Bluepill-emu](https://github.com/danish9661/STM32-Bluepill-emu)** | An emulator for the STM32 Bluepill board, enabling testing and development without physical hardware. Streamlines the firmware CI/CD pipeline. · `C/C++` `STM32` |
+| **[stm32F4-emulator](https://github.com/danish9661/stm32F4-emulator.git)** | An emulator for the STM32 F4 board, enabling testing and development without physical hardware. Streamlines the firmware CI/CD pipeline. · `C/C++` `STM32` |
+| **[Bramble-wasm](https://github.com/danish9661/Bramble-wasm.git)** | An emulator for the STM32 Bluepill board, enabling testing and development without physical hardware. Streamlines the firmware CI/CD pipeline. · `C/C++` `STM32` |
 | **[es32s3-hid](https://github.com/danish9661/es32s3-hid)** | Firmware leveraging the ESP32-S3's USB capabilities to act as a Human Interface Device (HID). · `ESP32-S3` `C++` `IoT` |
 
 
