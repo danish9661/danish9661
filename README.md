@@ -31,8 +31,7 @@ I'm an engineer who builds **in-browser embedded toolchains**, **hardware emulat
 | **[esp32-emu](https://github.com/danish9661/esp32-emu)** | Open-source ESP32 emulator — run real firmware locally or in your browser with no hardware or cloud. | `Rust` `ESP32` `WASM` |
 | **[Arduino-simulator (OpenHW Studio)](https://github.com/danish9661/Arduino-simulator)** | Open-source hardware simulator monorepo combining frontend, backend, and in-browser emulator workflows. | `JS` `Embedded` |
 | **[pico-emu](https://github.com/danish9661/pico-emu)** | From-scratch Raspberry Pi RP2040 & RP2350 emulator (ARM Cortex-M0+ Thumb & RISC-V Hazard3) executing UF2 & ELF firmware. | `C` `RP2040` `RISC-V` |
-| **[microbit-emulator](https://github.com/danish9661/microbit-emulator)** | Browser-ready BBC micro:bit emulator written in Rust. | `Rust` `ARM` |
-| **[uno-r4-emulator](https://github.com/danish9661/uno-r4-emulator)** | Renesas UNO R4 microcontroller emulator written in Rust. | `Rust` `Renesas` |
+| **[es32s3-hid](https://github.com/danish9661/es32s3-hid)** | Firmware leveraging the ESP32-S3's native USB capabilities to act as a Human Interface Device (HID). | `C++` `ESP32-S3` `USB` |
 
 ## Stack
 
