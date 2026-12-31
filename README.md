@@ -4,7 +4,7 @@
 
 [![What I do](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=3B82F6&center=true&vCenter=true&width=760&lines=In-Browser+Compilers+(Clang+%26+GCC+in+WASM);MCU+Emulators+in+Rust+%26+C+(STM32%2C+ESP32%2C+RP2040);Building+OpenHW+Studio+Tools;Bridging+Hardware%2C+Firmware+%26+Edge+ML)](#)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://danish9661.github.io/aboutme/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://danish9661.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-danish966/)
 [![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~danish9661)
 [![Email](https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:9661346164h@gmail.com)
@@ -89,6 +89,6 @@ I'm an engineer who builds **in-browser embedded toolchains**, **hardware emulat
 
 ## Let's Connect
 
-**Let's build something.** · [Email me](mailto:9661346164h@gmail.com) · [LinkedIn](https://www.linkedin.com/in/md-danish966/) · [Portfolio](https://danish9661.github.io/aboutme/) · [npm](https://www.npmjs.com/~danish9661)
+**Let's build something.** · [Email me](mailto:9661346164h@gmail.com) · [LinkedIn](https://www.linkedin.com/in/md-danish966/) · [Portfolio](https://danish9661.me/) · [npm](https://www.npmjs.com/~danish9661)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:3B82F6,100:2563EB&height=120&section=footer" alt="" />
