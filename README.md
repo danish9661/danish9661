@@ -27,15 +27,12 @@ I'm an engineer who builds **in-browser embedded toolchains**, **hardware emulat
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[arduino-compiler-wasm](https://github.com/danish9661/arduino-compiler-wasm)** | In-browser Arduino & bare-metal firmware compiler (Clang & GCC in WebAssembly) for **70 boards** across AVR, ESP32, STM32, RP2040/RP2350 & Renesas with 5,500+ packed libraries, PlatformIO & Zephyr support. | `WASM` `C` `JS` |
-| **[STM32F1-emulator](https://github.com/danish9661/STM32F1-emulator)** | STM32F103 Bluepill emulator running real Arduino firmware directly in the browser via WASM + Unicorn. | `Rust` `STM32` `WASM` |
+| **[stm32-emu](https://github.com/danish9661/stm32-emu)** | STM32 microcontroller emulator running real firmware directly in the browser. | `STM32` `WASM` |
+| **[esp32-emu](https://github.com/danish9661/esp32-emu)** | Open-source ESP32 emulator — run real firmware locally or in your browser with no hardware or cloud. | `Rust` `ESP32` `WASM` |
 | **[Arduino-simulator (OpenHW Studio)](https://github.com/danish9661/Arduino-simulator)** | Open-source hardware simulator monorepo combining frontend, backend, and in-browser emulator workflows. | `JS` `Embedded` |
 | **[pico-emu](https://github.com/danish9661/pico-emu)** | From-scratch Raspberry Pi RP2040 & RP2350 emulator (ARM Cortex-M0+ Thumb & RISC-V Hazard3) executing UF2 & ELF firmware. | `C` `RP2040` `RISC-V` |
 | **[microbit-emulator](https://github.com/danish9661/microbit-emulator)** | Browser-ready BBC micro:bit emulator written in Rust. | `Rust` `ARM` |
 | **[uno-r4-emulator](https://github.com/danish9661/uno-r4-emulator)** | Renesas UNO R4 microcontroller emulator written in Rust. | `Rust` `Renesas` |
-| **[esp-rv32-in-C](https://github.com/danish9661/esp-rv32-in-C)** | Lightweight ESP32 RISC-V (RV32) emulator implemented from scratch in C. | `C` `RISC-V` `ESP32` |
-| **[es32s3-hid](https://github.com/danish9661/es32s3-hid)** & **[ESP32S3-BLE-HID](https://github.com/danish9661/ESP32S3-BLE-HID)** | USB & Bluetooth LE Human Interface Device (HID) firmware for ESP32-S3. | `C++` `ESP32-S3` |
-| **[pi3-emu](https://github.com/danish9661/pi3-emu)** & **[8086emu](https://github.com/danish9661/8086emu)** | Systems CPU & board emulation experiments in Rust. | `Rust` `Systems` |
-| **[mira-sink](https://github.com/danish9661/mira-sink)** | Wireless display / receiver sink utility built in Kotlin. | `Kotlin` |
 
 ## Stack
 
